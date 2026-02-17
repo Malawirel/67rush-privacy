@@ -134,7 +134,7 @@ We encourage you to review this Privacy Policy periodically to stay informed abo
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or how we handle your information, please contact us:
 
-**Email:** etfb.studios@gmail.com
+**Email:** etfb.studios@gmail.com  
 **App:** 6 7 Rush  
 **Developer:** Steffen Heckmann
 
